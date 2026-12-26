@@ -1,0 +1,41 @@
+﻿mode,id,file,group,verdict,iou,max_corner_error
+fixed,01,01_invoice_glass.png,그림자 있음,미검출,0.000,
+fixed,02,02_wrinkled_application.png,복잡한 배경,미검출,0.000,
+fixed,03,03_program_form_desk.png,기울어짐,오검출,0.395,0.767
+fixed,04,04_wrinkled_rules_floral.png,복잡한 배경,오검출,0.120,0.420
+fixed,05,05_service_form_gray.png,단순 배경 + 정면,성공,0.997,0.002
+fixed,06,06_receipt_wood.png,복잡한 배경,성공,0.991,0.003
+fixed,07,07_receipt_marble_shadow.png,그림자 있음,미검출,0.000,
+fixed,08,08_receipt_market24.png,기울어짐,성공,0.978,0.010
+fixed,09,09_hospital_form_shadow.png,그림자 있음,성공,0.973,0.027
+fixed,10,10_diagnosis_hand.png,복잡한 배경,오검출,0.106,0.343
+fixed,11,11_scanner_test_page.png,단순 배경 + 정면,성공,0.996,0.002
+fixed,12,12_receipt_codimart.png,단순 배경 + 정면,성공,0.988,0.004
+fixed,13,13_notice_dark_shadow.png,그림자 있음,미검출,0.000,
+fixed,14,14_business_card.png,기울어짐,부분,0.951,0.096
+fixed,15,15_waybill_pattern.png,기울어짐,성공,0.985,0.006
+fixed,16,16_program_form_sunlight.png,기울어짐,미검출,0.000,
+fixed,17,17_course_form_fullframe.png,단순 배경 + 정면,미검출,0.000,
+fixed,18,18_inspection_report_shadow.png,그림자 있음,부분,0.932,0.068
+fixed,19,19_certificate.png,단순 배경 + 정면,성공,0.996,0.002
+fixed,20,20_collage.png,복잡한 배경,미검출,0.000,
+auto,01,01_invoice_glass.png,그림자 있음,부분,0.959,0.067
+auto,02,02_wrinkled_application.png,복잡한 배경,오검출,0.669,0.469
+auto,03,03_program_form_desk.png,기울어짐,성공,0.991,0.006
+auto,04,04_wrinkled_rules_floral.png,복잡한 배경,부분,0.937,0.054
+auto,05,05_service_form_gray.png,단순 배경 + 정면,성공,0.994,0.004
+auto,06,06_receipt_wood.png,복잡한 배경,성공,0.994,0.004
+auto,07,07_receipt_marble_shadow.png,그림자 있음,부분,0.953,0.060
+auto,08,08_receipt_market24.png,기울어짐,성공,0.981,0.014
+auto,09,09_hospital_form_shadow.png,그림자 있음,성공,0.952,0.032
+auto,10,10_diagnosis_hand.png,복잡한 배경,미검출,0.000,
+auto,11,11_scanner_test_page.png,단순 배경 + 정면,성공,0.996,0.004
+auto,12,12_receipt_codimart.png,단순 배경 + 정면,성공,0.988,0.004
+auto,13,13_notice_dark_shadow.png,그림자 있음,성공,0.983,0.021
+auto,14,14_business_card.png,기울어짐,부분,0.950,0.096
+auto,15,15_waybill_pattern.png,기울어짐,성공,0.985,0.006
+auto,16,16_program_form_sunlight.png,기울어짐,성공,0.991,0.004
+auto,17,17_course_form_fullframe.png,단순 배경 + 정면,미검출,0.000,
+auto,18,18_inspection_report_shadow.png,그림자 있음,성공,0.988,0.006
+auto,19,19_certificate.png,단순 배경 + 정면,성공,0.994,0.004
+auto,20,20_collage.png,복잡한 배경,오검출,0.000,
